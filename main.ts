@@ -10,9 +10,10 @@ import { join } from "node:path";
 const rating = "★★★☆☆";
 const scene =
   "He ate me from yesterday's coffee mug at 2:19 because every bowl was dirty,";
-const turn = "then called it self-care. I tasted both.";
+const excuse = "then called it self-care.";
+const verdict = "I tasted both.";
 
-const line = `${rating} ${scene} ${turn}`;
+const line = `${rating} ${scene} ${excuse} ${verdict}`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
